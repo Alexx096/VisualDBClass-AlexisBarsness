@@ -1,0 +1,10 @@
+As a client, I want to register my dog, so that the trainer has my dog's information.
+
+As a dog trainer, I want to see my upcoming sessions, so I know which dogs I am training.
+
+As an admin, I want to add more available training times, so that the schedule is more open for clients.
+
+As a client, I want to make my payment, so that I know my training session is confirmed.
+
+As an admin, I want to review client payments, so that I can see their payment history.
+

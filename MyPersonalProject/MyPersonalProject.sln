@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# SQL Server Management Studio Version 21
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "projectDogTraining", "projectDogTraining\projectDogTraining.ssmssqlproj", "{470D3C34-0BBE-0EF5-C9B3-095B845027C8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Default|Default = Default|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5C4565B1-6755-411C-90C9-E4D726F36300}.Default|Default.ActiveCfg = Default
+		{470D3C34-0BBE-0EF5-C9B3-095B845027C8}.Default|Default.ActiveCfg = Default
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3B6176F7-EB45-4C6F-ABE7-6FC55355F674}
+	EndGlobalSection
+EndGlobal

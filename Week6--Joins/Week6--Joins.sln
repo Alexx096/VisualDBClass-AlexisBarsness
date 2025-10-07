@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# SQL Server Management Studio Version 21
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "Week6--Joins", "Week6--Joins.ssmssqlproj", "{289447BD-1BEC-CBE6-0D74-E73A50879497}"
+EndProject
+Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "projectDogTraining", "..\projectDogTraining\projectDogTraining.ssmssqlproj", "{026F61A9-8329-C933-80A9-D251411C1AC1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Default|Default = Default|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{289447BD-1BEC-CBE6-0D74-E73A50879497}.Default|Default.ActiveCfg = Default
+		{026F61A9-8329-C933-80A9-D251411C1AC1}.Default|Default.ActiveCfg = Default
+		{A886F918-1119-46CC-A8E5-F96B375AA77C}.Default|Default.ActiveCfg = Default
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EE3E7941-D978-47AA-B923-A3B7DFE80DE1}
+	EndGlobalSection
+EndGlobal

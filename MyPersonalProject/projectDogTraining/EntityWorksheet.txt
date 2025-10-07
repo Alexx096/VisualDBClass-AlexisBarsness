@@ -1,0 +1,11 @@
+Person(ID, First_Name, Last_Name, Phone, Email)
+Client(ID, Person_ID, Number_Of_Dogs)
+Trainer(ID, Person_ID, Hire_Date, Hourly_Rate)
+Admin(ID, Person_ID, Hire_Date)
+
+Dog(ID, Client_ID, Name, Breed, Age, Gender, Notes)
+
+Session(ID, Dog_ID, Trainer_ID, Date, Time)
+
+Payment(ID, Client_ID, Dog_ID, Amount, Payment_Date, Method)
+
